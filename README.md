@@ -1,21 +1,17 @@
 # ros2-lessons
 
-Version 1.1.0 - created 2026-12-08, last modified 2026-12-09
-Change history: 1.1.0 lesson 2, `exercises/` folder. 1.0.0 first version, lesson 1.
+Version 1.1.1 - created 2026-12-08, last modified 2026-12-09
+Change history: 1.1.1 one line per paragraph (no hard wraps). 1.1.0 lesson 2, `exercises/` folder. 1.0.0 first version, lesson 1.
 
-Lessons for understanding ROS 2 (Humble) through a real robot: **rover1**, a differential-drive robot
-with a Jetson Orin Nano, an ESP32 motor controller and an RPLidar A1. Each lesson takes one part of rover1's existing,
-working code, explains it, and ends with hands-on steps and self-check questions.
+Lessons for understanding ROS 2 (Humble) through a real robot: **rover1**, a differential-drive robot with a Jetson Orin Nano, an ESP32 motor controller and an RPLidar A1. Each lesson takes one part of rover1's existing, working code, explains it, and ends with hands-on steps and self-check questions.
 
-The aim is to understand clearly how the pieces fit together and how the basic programs work,
-not to become a ROS expert.
+The aim is to understand clearly how the pieces fit together and how the basic programs work, not to become a ROS expert.
 
 ## Starting point
 
 - Knows: topics, publishers, subscribers, services (from online courses); basic Python.
 - Weaker: controllers and ros2_control; C/C++ (C++ code is read for what it does, not line by line).
-- Practice machine: an Ubuntu 22.04 VM with ROS 2 Humble (also the RViz host). Most lessons need no
-  robot: rover1 runs with mock hardware or a simulated ESP32 (`ros2/tools/fake_llc.py`).
+- Practice machine: an Ubuntu 22.04 VM with ROS 2 Humble (also the RViz host). Most lessons need no robot: rover1 runs with mock hardware or a simulated ESP32 (`ros2/tools/fake_llc.py`).
 
 ## Lessons
 
@@ -31,8 +27,7 @@ not to become a ROS expert.
 
 ## Exercises
 
-Your own code lives in `exercises/`, starting with the `rover1_practice` package (lesson 2). It is
-linked into the VM's workspace (`~/rover1_ws/src`), so it builds alongside rover1's packages.
+Your own code lives in `exercises/`, starting with the `rover1_practice` package (lesson 2). It is linked into the VM's workspace (`~/rover1_ws/src`), so it builds alongside rover1's packages.
 
 ## How a lesson is used
 
@@ -41,5 +36,4 @@ linked into the VM's workspace (`~/rover1_ws/src`), so it builds alongside rover
 3. Answer the "Check yourself" questions before opening the answers.
 4. Bring back what didn't make sense; the next lesson starts from there.
 
-Lessons are versioned (version block at the top of each file). The format is plain markdown so the
-same material can later be used by the Piper assistant for spoken review questions.
+Lessons are versioned (version block at the top of each file). The format is plain markdown so the same material can later be used by the Piper assistant for spoken review questions.
