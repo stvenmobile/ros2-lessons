@@ -1,7 +1,7 @@
 # ros2-lessons
 
-Version 1.1.1 - created 2026-12-08, last modified 2026-12-09
-Change history: 1.1.1 one line per paragraph (no hard wraps). 1.1.0 lesson 2, `exercises/` folder. 1.0.0 first version, lesson 1.
+Version 1.2.0 - created 2026-12-08, last modified 2026-12-09
+Change history: 1.2.0 reference section, Python basics primer. 1.1.1 one line per paragraph (no hard wraps). 1.1.0 lesson 2, `exercises/` folder. 1.0.0 first version, lesson 1.
 
 Lessons for understanding ROS 2 (Humble) through a real robot: **rover1**, a differential-drive robot with a Jetson Orin Nano, an ESP32 motor controller and an RPLidar A1. Each lesson takes one part of rover1's existing, working code, explains it, and ends with hands-on steps and self-check questions.
 
@@ -24,6 +24,10 @@ The aim is to understand clearly how the pieces fit together and how the basic p
 | 5 | The hardware plugin and the serial protocol | `rover1_hardware/src/rover1_system.cpp`, `fake_llc.py` | planned |
 | 6 | SLAM with slam_toolbox | `ros2/SLAM.md` | planned |
 | 7 | Navigation with Nav2 | (new) | planned |
+
+## Reference
+
+- [Python basics for ROS 2 nodes](reference/python_basics.md): functions, classes and objects, `self`, inheritance, callbacks, message queues, `id` / `is` / `==`, common errors.
 
 ## Exercises
 
