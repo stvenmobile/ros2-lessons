@@ -1,7 +1,7 @@
 # ros2-lessons
 
-Version 1.0.0 - created 2026-12-08, last modified 2026-12-08
-Change history: 1.0.0 first version, lesson 1.
+Version 1.1.0 - created 2026-12-08, last modified 2026-12-09
+Change history: 1.1.0 lesson 2, `exercises/` folder. 1.0.0 first version, lesson 1.
 
 Lessons for understanding ROS 2 (Humble) through a real robot: **rover1**, a differential-drive robot
 with a Jetson Orin Nano, an ESP32 motor controller and an RPLidar A1. Each lesson takes one part of rover1's existing,
@@ -21,13 +21,18 @@ not to become a ROS expert.
 
 | # | Lesson | rover1 files | Status |
 | :--- | :--- | :--- | :--- |
-| 1 | [How rover1 starts up](lessons/01_how_rover1_starts_up.md) | `rover1_bringup/launch/rover1.launch.py` | ready |
-| 2 | Topics, messages and a first rclpy node | `/cmd_vel`, `/odom` | planned |
+| 1 | [How rover1 starts up](lessons/01_how_rover1_starts_up.md) | `rover1_bringup/launch/rover1.launch.py` | done |
+| 2 | [Topics, messages and a first rclpy node](lessons/02_topics_messages_first_node.md) | `/cmd_vel`, `/odom` | ready |
 | 3 | The URDF and TF frames | `rover1_bringup/urdf/rover1.urdf.xacro` | planned |
 | 4 | ros2_control: controllers, hardware, controller manager | `rover1_bringup/config/rover1_controllers.yaml` | planned |
 | 5 | The hardware plugin and the serial protocol | `rover1_hardware/src/rover1_system.cpp`, `fake_llc.py` | planned |
 | 6 | SLAM with slam_toolbox | `ros2/SLAM.md` | planned |
 | 7 | Navigation with Nav2 | (new) | planned |
+
+## Exercises
+
+Your own code lives in `exercises/`, starting with the `rover1_practice` package (lesson 2). It is
+linked into the VM's workspace (`~/rover1_ws/src`), so it builds alongside rover1's packages.
 
 ## How a lesson is used
 
