@@ -1,7 +1,8 @@
 # Lesson 1 - How rover1 starts up
 
-Version 1.0.0 - created 2026-12-08, last modified 2026-12-08
-Change history: 1.0.0 first version (includes a note on where rclpy fits).
+Version 1.0.1 - created 2026-12-08, last modified 2026-12-08
+Change history: 1.0.1 section 4.1: real clone address (was a placeholder), ros-dev-tools for colcon,
+sourcing explained. 1.0.0 first version (includes a note on where rclpy fits).
 
 **Goal:** understand what happens, step by step, when you type
 `ros2 launch rover1_bringup rover1.launch.py`, and be able to see each piece running.
@@ -134,16 +135,23 @@ five actions.
 
 ### 4.1 Get the packages onto the VM (once)
 ```bash
-sudo apt install ros-humble-ros2-control ros-humble-ros2-controllers ros-humble-xacro \
+sudo apt install ros-dev-tools ros-humble-ros2-control ros-humble-ros2-controllers ros-humble-xacro \
   ros-humble-robot-state-publisher ros-humble-teleop-twist-keyboard ros-humble-rqt-graph
-git clone <your rover1 repo URL> ~/rover1      # the repo lives outside the workspace
+git clone git@github.com:stvenmobile/rover1.git ~/rover1     # the repo lives outside the workspace
 mkdir -p ~/rover1_ws/src && cd ~/rover1_ws/src
 ln -s ~/rover1/ros2/src/rover1_bringup ~/rover1/ros2/src/rover1_hardware .
+source /opt/ros/humble/setup.bash
 cd ~/rover1_ws && colcon build --packages-select rover1_hardware rover1_bringup
 source install/setup.bash
 ```
-The workspace's `src/` holds only links to the two packages, so colcon builds exactly those (with
-the whole repo inside `src/`, it would also pick up `rover1_web`).
+- `ros-dev-tools` brings `colcon` (the build tool) and `rosdep`.
+- The workspace's `src/` holds only links to the two packages, so colcon builds exactly those (with
+  the whole repo inside `src/`, it would also pick up `rover1_web`).
+- The build ends with `Summary: 2 packages finished`. Always run `colcon build` from the workspace
+  folder (`~/rover1_ws`), never from inside `src/`.
+- **Every new terminal needs both `source` lines**: the first adds ROS itself, the second adds your
+  workspace's packages. Add the first to `~/.bashrc` once:
+  `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc`
 
 ### 4.2 Launch with mock hardware (terminal 1)
 ```bash
